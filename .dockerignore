@@ -1,0 +1,4 @@
+data/
+evaluation/results/
+**/__pycache__
+.git
